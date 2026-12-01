@@ -34,7 +34,7 @@
 - [The eighth divisor-sum jump](proofs/divisor-sums.md)
 - [核验程序](code)
 
-更大的数学笔记合集见 [math-notes-e-and-grid-snakes](https://github.com/puzi12138/math-notes-e-and-grid-snakes)。
+更多课题与成果见[数学研究目录](https://github.com/puzi12138/math-research/blob/main/README.zh-CN.md)。
 
 ## 复核
 

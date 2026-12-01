@@ -34,7 +34,7 @@ The asymptotic statements are proved from divisor-sum identities, Euler products
 - [第八项的精确核验](proofs/divisor-sums.zh-CN.md)
 - [Verification programs](code)
 
-The broader collection of related mathematical notes is in [math-notes-e-and-grid-snakes](https://github.com/puzi12138/math-notes-e-and-grid-snakes).
+More topics and results are listed in the [mathematics research catalog](https://github.com/puzi12138/math-research).
 
 ## Verification
 
