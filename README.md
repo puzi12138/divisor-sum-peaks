@@ -6,21 +6,21 @@ This repository contains a general asymptotic theorem for the first integer whos
 
 ## Main theorem
 
-Let (sigma(m)) be the sum of positive divisors and (I(m)=sigma(m)/m). For a nonempty finite set (Hsubset\mathbb Z\setminus\{0\}), let (A_H(t)) be the least positive (k) for which every (k+h>0) and
+Let $`\sigma(m)`$ be the sum of positive divisors and put $`I(m)=\sigma(m)/m`$. For a nonempty finite set $`H\subset\mathbb Z\setminus\{0\}`$ and a real $`t>0`$, let $`A_H(t)`$ be the least positive integer $`k`$ for which every $`h\in H`$ satisfies $`k+h>0`$ and
 
-\[
-\sigma(k)>t\,\sigma(k+h)\qquad(h\in H).
-\]
+```math
+\sigma(k)>t\,\sigma(k+h).
+```
 
-If (M=\max_{h\in H}I(|h|)), then
+If $`M=\max_{h\in H}I(|h|)`$, then
 
-\[
+```math
 \log\log A_H(t)=e^{-\gamma}Mt+O_H(1/t)
-\]
+```
 
-as (t\to\infty). The proof also gives an unconditional sharper error term. The leading constant depends on the absolute shift sizes, while the signs affect the finite comparisons.
+as $`t\to\infty`$. The proof also gives an unconditional sharper error term. The leading constant depends on the absolute shift sizes, while the signs affect the finite comparisons.
 
-The adjacent case (H=\{-1,1\}) yields the digit-growth theorem for the first one-sided divisor-sum jump. The repository also includes the exact finite certificate for the eighth term of OEIS A397554, along with the ninefold, tenfold, and two-sided eightfold checks.
+Taking $`H=\{-1\}`$ compares each integer with its predecessor and yields the digit-growth theorem for the first one-sided divisor-sum jump. Taking $`H=\{-1,1\}`$ requires the divisor sum to exceed $`t`$ times each neighbor's divisor sum. The repository also includes the exact finite certificate for the eighth term of OEIS A397554, along with the ninefold, tenfold, and two-sided eightfold checks.
 
 The asymptotic statements are proved from divisor-sum identities, Euler products, least-common-multiple constructions, and classical prime estimates. The programs verify finite candidate reductions and primality certificates with exact integer arithmetic.
 

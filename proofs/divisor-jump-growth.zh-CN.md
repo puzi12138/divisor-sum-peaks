@@ -2,7 +2,7 @@
 
 [English](divisor-jump-growth.md) · **简体中文**
 
-令 $\sigma(k)$ 表示 $k$ 的全部正因数之和，$A(n)$ 是满足 $\sigma(k)>n\sigma(k-1)$ 的最小整数 $k\ge2$，$d(n)$ 是 $A(n)$ 的十进制位数。下文给出一个基于经典素数估计的渐近推论。这里的 $\log$ 均为自然对数，$\gamma$ 为欧拉常数。[数列定义及已有工作](https://github.com/oeis/oeisdata/blob/672832348e69016b7960ac4b6b9a5e51092e73a9/seq/A397/A397554.seq)
+令 $`\sigma(k)`$ 表示 $`k`$ 的全部正因数之和，$`A(n)`$ 是满足 $`\sigma(k)>n\sigma(k-1)`$ 的最小整数 $`k\ge2`$，$`d(n)`$ 是 $`A(n)`$ 的十进制位数。下文给出一个基于经典素数估计的渐近推论。这里的 $`\log`$ 均为自然对数，$`\gamma`$ 为欧拉常数。[数列定义及已有工作](https://github.com/oeis/oeisdata/blob/672832348e69016b7960ac4b6b9a5e51092e73a9/seq/A397/A397554.seq)
 
 **定理。** 当整数 $n\to\infty$ 时，
 
@@ -11,11 +11,11 @@ $$
 d(n)\sim \frac{\exp(e^{-\gamma}n)}{\log 10}.
 $$
 
-特别地，$d(n+1)/d(n)\to \exp(e^{-\gamma})\approx1.75322944$。这个极限描述的是阈值每增加 1 时**位数**之间的比例。
+特别地，$`d(n+1)/d(n)\to \exp(e^{-\gamma})\approx1.75322944`$。这个极限描述的是阈值每增加 1 时**位数**之间的比例。
 
 ### 用到的素数估计
 
-记 $I(m)=\sigma(m)/m$、$D_y=\operatorname{lcm}(1,\ldots,y)$，其中 $y$ 是正整数。以下三条经典无条件估计已足够：
+记 $`I(m)=\sigma(m)/m`$、$`D_y=\mathrm{lcm}(1,\ldots,y)`$，其中 $`y`$ 是正整数。以下三条经典无条件估计已足够：
 
 $$
 \prod_{p\le y}\frac{p}{p-1}=e^\gamma\log y+O(1/\log y),\qquad
@@ -64,9 +64,9 @@ $$
 \log\log A(n)\le\log\log(yD_y)=\log y+O(1/\log y)=e^{-\gamma}n+O(1/n).
 $$
 
-反过来，$k\ge3$ 时有 $\sigma(k-1)\ge 1+(k-1)=k$。对 $k=A(n)$，必有 $I(k)>n$。$n\to\infty$ 时 $A(n)\to\infty$，因为有限多个位置的比值有有限上界。令 $u=\log\log A(n)$，前述第三条估计给出 $n<e^\gamma u+O(1/u)$。先得到 $u$ 至少是 $n$ 的一个固定正倍数，再代回即得 $u\ge e^{-\gamma}n-O(1/n)$。与上界合并，第一式成立。
+反过来，$`k\ge3`$ 时有 $`\sigma(k-1)\ge 1+(k-1)=k`$。对 $`k=A(n)`$，必有 $`I(k)>n`$。$`n\to\infty`$ 时 $`A(n)\to\infty`$，因为有限多个位置的比值有有限上界。令 $`u=\log\log A(n)`$，前述第三条估计给出 $`n<e^\gamma u+O(1/u)`$。先得到 $`u`$ 至少是 $`n`$ 的一个固定正倍数，再代回即得 $`u\ge e^{-\gamma}n-O(1/n)`$。与上界合并，第一式成立。
 
-最后，$d(n)=\lfloor\log A(n)/\log 10\rfloor+1$。对第一式取指数可得位数渐近式，分别对 $n+1$ 和 $n$ 使用该式并相除，即得位数增长因子的极限。
+最后，$`d(n)=\lfloor\log A(n)/\log 10\rfloor+1`$。对第一式取指数可得位数渐近式，分别对 $`n+1`$ 和 $`n`$ 使用该式并相除，即得位数增长因子的极限。
 
 ### 两侧同时跳跃也有相同的增长律
 

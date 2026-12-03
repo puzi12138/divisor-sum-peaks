@@ -15,7 +15,7 @@ In particular the ratio of successive digit counts tends to $\exp(e^{-\gamma})\a
 
 ### Prime estimates
 
-Put $I(m)=\sigma(m)/m$ and $D_y=\operatorname{lcm}(1,\ldots,y)$ for positive integers $y$. We use three unconditional estimates as the arguments tend to infinity:
+Put $`I(m)=\sigma(m)/m`$ and $`D_y=\mathrm{lcm}(1,\ldots,y)`$ for positive integers $`y`$. We use three unconditional estimates as the arguments tend to infinity:
 
 $$
 \prod_{p\le y}\frac{p}{p-1}=e^\gamma\log y+O(1/\log y),\qquad

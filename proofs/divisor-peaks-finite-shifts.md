@@ -10,17 +10,17 @@ $$
 \log\log A_H(t)=bt+O_H(1/t).
 $$
 
-For example, $H=\{-1,1\}$ gives $M=1$. For $H=\{-1,2\}$ it is $M=3/2$, since $\sigma(2)=3$. The sign of a shift affects finite comparisons, while its absolute value determines its contribution to the leading constant. [The adjacent-integer cases](divisor-jump-growth.md)
+For example, $`H=\{-1,1\}`$ gives $`M=1`$. For $`H=\{-1,2\}`$ it is $`M=3/2`$, since $`\sigma(2)=3`$. The sign of a shift affects finite comparisons, while its absolute value determines its contribution to the leading constant. [The adjacent-integer cases](divisor-jump-growth.md)
 
 ### A lower bound for the first position
 
-For $h\in H$ let $d=|h|$. The prime-power formula for $I$ gives $I(\gcd(k,d))I(\operatorname{lcm}(k,d))=I(k)I(d)$ and makes $I$ increasing under divisibility. Since $\gcd(k,d)$ divides $k+h$,
+For $`h\in H`$ let $`d=|h|`$. The prime-power formula for $`I`$ gives $`I(\gcd(k,d))I(\mathrm{lcm}(k,d))=I(k)I(d)`$ and makes $`I`$ increasing under divisibility. Since $`\gcd(k,d)`$ divides $`k+h`$,
 
-$$
-\frac{I(k)}{I(k+h)}\le\frac{I(\operatorname{lcm}(k,d))}{I(d)}.
-$$
+```math
+\frac{I(k)}{I(k+h)}\le\frac{I(\mathrm{lcm}(k,d))}{I(d)}.
+```
 
-Choose $h$ attaining $M$. Write $u=\log\log k$. The classical inequality $I(m)\le m/\varphi(m)\le e^\gamma\log\log m+O(1/\log\log m)$, with $\varphi$ Euler's totient, applies to $\operatorname{lcm}(k,d)$, which lies between $k$ and $dk$. Hence $\log\log\operatorname{lcm}(k,d)=u+O_H(1/\log k)$. Multiplying by $k/(k+h)=1+O_H(1/k)$ yields
+Choose $`h`$ attaining $`M`$. Write $`u=\log\log k`$. The classical inequality $`I(m)\le m/\varphi(m)\le e^\gamma\log\log m+O(1/\log\log m)`$, with $`\varphi`$ Euler's totient, applies to $`\mathrm{lcm}(k,d)`$, which lies between $`k`$ and $`dk`$. Hence $`\log\log\mathrm{lcm}(k,d)=u+O_H(1/\log k)`$. Multiplying by $`k/(k+h)=1+O_H(1/k)`$ yields
 
 $$
 \min_{h\in H}\frac{\sigma(k)}{\sigma(k+h)}
@@ -31,21 +31,21 @@ As $t\to\infty$, any qualifying $k$ tends to infinity because finitely many posi
 
 ### One position for all the shifts
 
-For real $y$ sufficiently large, put $D=\operatorname{lcm}(1,\ldots,\lfloor y\rfloor)$, $J=\lceil y^2\rceil$ and $k=jD$ with $1\le j\le J$. For each $d=|h|$, every prime $p\le y$ divides $D/d$. Indeed, the finitely many $p$ dividing a member $d$ eventually satisfy $p^{v_p(d)+1}\le y$. It follows that
+For real $`y`$ sufficiently large, put $`D=\mathrm{lcm}(1,\ldots,\lfloor y\rfloor)`$, $`J=\lceil y^2\rceil`$ and $`k=jD`$ with $`1\le j\le J`$. For each $`d=|h|`$, every prime $`p\le y`$ divides $`D/d`$. Indeed, the finitely many $`p`$ dividing a member $`d`$ eventually satisfy $`p^{v_p(d)+1}\le y`$. It follows that
 
-$$
-m_h(j)=jD/d+\operatorname{sgn}(h)
-$$
+```math
+m_h(j)=jD/d+\mathrm{sgn}(h)
+```
 
 is positive and has no prime factor at most $y$. Also $\gcd(m_h(j),d)=1$, so $I(k+h)=I(d)I(m_h(j))$.
 
 Write $X=JD+\max_{h\in H}|h|$. For $p>y$, the congruence $p\mid m_h(j)$ selects a single class of $j$ modulo $p$, since every prime dividing $D$ is at most $y$. As $\log I(m)\le\sum_{p\mid m}1/(p-1)$, averaging gives
 
-$$
+```math
 \frac1J\sum_{j=1}^J\sum_{h\in H}\log I(m_h(j))
 \le |H|\sum_{y<p\le X}\frac{1/p+1/J}{p-1}
 =O_H\left(\frac1y+\frac{\log X}{J}\right)=O_H(1/y).
-$$
+```
 
 The first sum is bounded using $\sum_{r>y}1/[r(r-1)]=O(1/y)$, and the second by the harmonic sum up to $X$. Here $\log X=O(y)$ since $\log D=y+O(y/\log y)$. All terms are nonnegative, so one $j$ simultaneously gives $I(m_h(j))=1+O_H(1/y)$ for every shift.
 
@@ -68,7 +68,7 @@ $$
 \log\log A_H(t)=bt+O_H\bigl(\exp(-c_H G(t))\bigr).
 $$
 
-Here are the changes in the prime estimates. Put $\theta(x)=\sum_{p\le x}\log p$ and $\psi(x)=\log\operatorname{lcm}(1,\ldots,\lfloor x\rfloor)$. For both functions the error from $x$ is $O(x\exp(-cG(\log x)))$ for some $c>0$. Partial summation of $\int_{2^-}^x (s\log s)^{-1}\,d\theta(s)$ gives $\sum_{p\le x}1/p=\log\log x+C+O(\exp(-c'G(\log x)))$. Indeed, the error after removal of its limiting constant is bounded by the endpoint error and a constant times $\int_{\log x}^{\infty}\exp(-cG(v))\,dv/v$. Since $G'(v)/G(v)\asymp1/v$, substitution gives the asserted bound. Terms of order at least two in the logarithm of the Euler product have tail $O(1/x)$. Mertens' product theorem fixes the constant after exponentiation. Absorbing a factor $\log x$ into a smaller exponent gives
+Here are the changes in the prime estimates. Put $`\theta(x)=\sum_{p\le x}\log p`$ and $`\psi(x)=\log\mathrm{lcm}(1,\ldots,\lfloor x\rfloor)`$. For both functions the error from $`x`$ is $`O(x\exp(-cG(\log x)))`$ for some $`c>0`$. Partial summation of $`\int_{2^-}^x (s\log s)^{-1}\,d\theta(s)`$ gives $`\sum_{p\le x}1/p=\log\log x+C+O(\exp(-c'G(\log x)))`$. Indeed, the error after removal of its limiting constant is bounded by the endpoint error and a constant times $`\int_{\log x}^{\infty}\exp(-cG(v))\,dv/v`$. Since $`G'(v)/G(v)\asymp1/v`$, substitution gives the asserted bound. Terms of order at least two in the logarithm of the Euler product have tail $`O(1/x)`$. Mertens' product theorem fixes the constant after exponentiation. Absorbing a factor $`\log x`$ into a smaller exponent gives
 
 $$
 \prod_{p\le x}(1-1/p)^{-1}=e^\gamma\log x+O(\exp(-c''G(\log x))).
