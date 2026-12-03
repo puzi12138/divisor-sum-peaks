@@ -43,7 +43,7 @@ Write $X=JD+\max_{h\in H}|h|$. For $p>y$, the congruence $p\mid m_h(j)$ selects 
 
 ```math
 \frac1J\sum_{j=1}^J\sum_{h\in H}\log I(m_h(j))
-\le |H|\sum_{y<p\le X}\frac{1/p+1/J}{p-1}
+\le |H|\sum_{y\lt p\le X}\frac{1/p+1/J}{p-1}
 =O_H\left(\frac1y+\frac{\log X}{J}\right)=O_H(1/y).
 ```
 
