@@ -78,4 +78,4 @@ $$
 
 构造 $jD$ 时的 $O_H(1/y)$ 与 $O(y^{-1/2})$ 误差都更小，对 $\psi(y)$ 的加强估计则控制了 $\log\log(jD)$。由于 $G(bt)/G(t)\to b^{3/5}$，取 $\log y=bt+K\exp(-c_HG(t))$，让 $c_H$ 足够小且 $K$ 足够大，依然能使所有比值严格越过阈值。对任意 $m$ 的加强估计给出相应的下界。
 
-王元以及后来的 Erdős 与 Schinzel 研究过相邻整数上多个比值的同时取值，给出了固定目标下的存在性结果。这里让阈值增大，估计同时满足各项比较的首个整数。[王元，定理 2](https://www.amss.cas.cn/dnwy/xscj/202105/P020210516454580777598.pdf) · [Erdős 与 Schinzel，第 473–474 页](https://users.renyi.hu/~p_erdos/1960-03.pdf)
+王元以及后来的 Erdős 与 Schinzel 研究过相邻整数上多个比值的同时取值，给出了固定目标下的存在性结果。这里让阈值增大，估计同时满足各项比较的首个整数。[王元，定理 2](https://amss.cas.cn/dnwy/xscj/202105/P020210516454580777598.pdf#page=10) · [Erdős 与 Schinzel，第 473–474 页](https://users.renyi.hu/~p_erdos/1960-03.pdf)
